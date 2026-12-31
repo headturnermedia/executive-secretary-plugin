@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "executive-secretary": {
+      "type": "http",
+      "url": "https://executivesecretary.app/api/mcp"
+    }
+  }
+}

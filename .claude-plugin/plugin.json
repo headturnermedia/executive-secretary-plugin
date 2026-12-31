@@ -1,0 +1,19 @@
+{
+  "name": "executive-secretary",
+  "displayName": "Executive Secretary",
+  "version": "1.0.0",
+  "description": "Your ward's executive secretary, in chat. Book interviews, plan Sundays, fill agendas, help youth lead, keep parents in the know, manage who goes next, with automated reminders that follow up.",
+  "author": {
+    "name": "Executive Secretary",
+    "email": "executivesecretaryapp@gmail.com",
+    "url": "https://executivesecretary.app"
+  },
+  "homepage": "https://executivesecretary.app/ai-assistants",
+  "license": "MIT",
+  "keywords": ["church", "ward", "calendar", "agenda", "scheduling", "volunteers"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://executivesecretary.app/ai-assistants",
+  "supportUrl": "https://executivesecretary.app/support",
+  "privacyPolicyUrl": "https://executivesecretary.app/privacy",
+  "termsOfServiceUrl": "https://executivesecretary.app/terms"
+}
