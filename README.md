@@ -2,7 +2,7 @@
 
 Helping wards stay organized, connected, and inspired.
 
-For adults 18 and older only, and each person confirms it before connecting. Ward leaders, bishoprics, presidencies and parents plan together in one place, with AI suggestions for goals, activities, rotations and reminders. Now adults can use it in a chat with Claude.
+For adults 18 and older only, and each person confirms it before connecting. Ward leaders, bishoprics, presidencies and parents plan together in one place, with AI suggestions for goals, activities, rotations and reminders. Now you can use it in a chat with Claude.
 
 Book appointments with the bishopric. Ask for an open time with the bishop or a counselor and book it in the chat.
 
@@ -12,9 +12,9 @@ Get Sunday ready. Ask who's speaking this week, fill in the sacrament program, a
 
 Manage who goes next. Line up bread, prayer and other rotations, and the app reminds each person by email, text, push or WhatsApp.
 
-How it works: sign in with your email. Claude works as you, with the same permissions your calling has. Parents see only their own family's schedule.
+How it works: sign in with your email. Claude works as you, with the same permissions your calling has. Parents see only their family's schedule.
 
-Youth data: youth can have their own accounts in the app, but Claude is only for adults. Leaders, parents and youth enter names, contact details and goals, to plan activities, book appointments and send reminders. The youth, their parents, youth leaders, the bishopric, ward admins, leaders given access and our support team can see goals. Bread rotation names show to the ward.
+Youth data: youth can have their own accounts in the app, but Claude is only for adults. Leaders, parents and youth enter names, contact details and goals to plan activities, book appointments and send reminders. The youth, their parents, youth leaders, the bishopric, ward admins, leaders given access and our support team can see goals. Bread rotation names show to the ward.
 
 What the tools can do in your name: appointment changes email the member. Adding a leader gives a sign in and can email an invite; adding a guardian opens their own child's records. Canceling a meeting notifies attendees, and assigned turns, tasks, meetings and steps get reminders. Other tools change or delete agenda items, announcements, meetings, rotations, activities and people, and move callings. Nothing pays, posts publicly or messages the whole ward.
 
