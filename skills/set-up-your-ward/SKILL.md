@@ -69,4 +69,4 @@ Tell them to open this plugin's Connectors tab, connect Executive Secretary, and
 - **A parent, or an adult member with no calling,** sees their own family's schedule and can't change anything. The email has to be the one their leaders have for them. If the connect page doesn't know it, a leader can add it in the Directory.
 - **Nobody in their ward uses the app yet:** the connect page has "Set up your ward". Anyone can start one, whatever their calling, and it brings them back here when it's done.
 - **Their ward is on the app, but they aren't on its list:** they ask a leader they know to add them with their email. The connect page also has "Find your ward", where they can ask to join.
-- **A youth** uses the app itself, at executivesecretary.app, by signing in with their own email. Claude is for adults.
+- **Anyone under 18** can't connect. Claude is for adults, and the connect page asks each person to confirm they're 18 or older. They tick that themselves. Never tell someone under 18 to tick it.
